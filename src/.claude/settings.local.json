@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Pc/Downloads/elite-fitness-palermo/**)",
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "Bash(ls:*)",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "WebFetch(domain:images.unsplash.com)"
+    ]
+  }
+}
